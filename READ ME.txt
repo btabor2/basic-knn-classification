@@ -1,0 +1,4 @@
+When downloading this file please place all entities in one file. This project was not allowed to be zipped and therefore could not be uploaded as one file. If not all places in a file together the .ipynb file may not work as intended as the routing to the data set is hardcoded in the boxes to read from the same file. If this can not be done the user will have to manually point to the .csv file in order for the project to run. 
+
+Thank you,
+Braxton Tabor
